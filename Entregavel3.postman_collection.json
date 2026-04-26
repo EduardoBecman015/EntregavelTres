@@ -1,0 +1,39 @@
+{
+  "info": {
+    "_postman_id": "9f02e86b-462f-4a27-b479-0e3414074280",
+    "name": "Entregavel3",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54325801",
+    "_collection_link": "https://go.postman.co/collection/54325801-9f02e86b-462f-4a27-b479-0e3414074280?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "http://localhost:3001/soma",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"a\": 10,\r\n  \"b\": 5\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3001/soma",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "soma"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
